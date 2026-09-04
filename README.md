@@ -1,5 +1,5 @@
 # ShadowFortress
-# 📛 ShadowFortress – A Blocklist Aggregator
+# 📛 ShadowFortress – A Blocklist Aggregator (Not active anymore)
 
 ![Open Source](https://img.shields.io/badge/open%20source-100%25-success)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
