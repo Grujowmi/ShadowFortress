@@ -1,29 +1,29 @@
 # IP Blocklist Aggregator - Statistics
 
-**Dernière mise à jour** : 2026-11-27 18:00:29
+**Dernière mise à jour** : 2026-11-28 00:00:38
 
 ---
 
 ## 📊 Blacklist Entrante (Inbound)
 
 - **Sources consultées** : 8
-- **Sources réussies** : 7
-- **Sources échouées** : 1
-- **IPs brutes collectées** : 60,073
-- **IPs uniques** : 42,628
-- **IPs dans la liste finale** : 42,628
+- **Sources réussies** : 8
+- **Sources échouées** : 0
+- **IPs brutes collectées** : 62,213
+- **IPs uniques** : 43,757
+- **IPs dans la liste finale** : 43,757
 
 ### Top 10 IPs par score
-1. `117.36.231.242` - Score: 3
-2. `185.226.197.57` - Score: 3
-3. `124.156.204.3` - Score: 3
-4. `82.147.85.244` - Score: 3
-5. `185.12.59.118` - Score: 3
-6. `45.156.87.78` - Score: 3
-7. `101.33.81.189` - Score: 3
-8. `193.47.62.153` - Score: 3
-9. `112.161.27.117` - Score: 3
-10. `212.102.39.41` - Score: 3
+1. `93.152.221.43` - Score: 4
+2. `93.123.109.116` - Score: 4
+3. `103.159.199.43` - Score: 4
+4. `103.248.120.6` - Score: 4
+5. `152.32.182.8` - Score: 4
+6. `187.87.144.234` - Score: 4
+7. `193.187.110.205` - Score: 4
+8. `216.180.246.191` - Score: 4
+9. `216.180.246.66` - Score: 4
+10. `185.194.178.89` - Score: 4
 
 
 ---
@@ -38,13 +38,13 @@
 - **IPs dans la liste finale** : 100,000
 
 ### Top 10 IPs par score
-1. `91.92.47.41` - Score: 3
-2. `80.94.92.179` - Score: 3
-3. `109.233.21.109` - Score: 3
-4. `120.193.9.169` - Score: 3
-5. `77.239.124.181` - Score: 3
-6. `85.217.140.38` - Score: 3
-7. `114.34.106.146` - Score: 3
-8. `64.89.160.222` - Score: 3
-9. `102.220.161.244` - Score: 3
-10. `65.49.1.222` - Score: 3
+1. `184.105.247.195` - Score: 3
+2. `109.160.32.131` - Score: 3
+3. `169.40.142.144` - Score: 3
+4. `138.68.103.218` - Score: 3
+5. `185.180.141.42` - Score: 3
+6. `167.71.52.200` - Score: 3
+7. `195.178.110.135` - Score: 3
+8. `193.32.162.84` - Score: 3
+9. `109.233.21.109` - Score: 3
+10. `91.92.47.94` - Score: 3
