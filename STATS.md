@@ -1,6 +1,6 @@
 # IP Blocklist Aggregator - Statistics
 
-**Dernière mise à jour** : 2026-11-28 06:00:30
+**Dernière mise à jour** : 2026-11-28 12:00:28
 
 ---
 
@@ -9,21 +9,21 @@
 - **Sources consultées** : 8
 - **Sources réussies** : 7
 - **Sources échouées** : 1
-- **IPs brutes collectées** : 60,337
-- **IPs uniques** : 45,434
-- **IPs dans la liste finale** : 45,434
+- **IPs brutes collectées** : 60,478
+- **IPs uniques** : 42,775
+- **IPs dans la liste finale** : 42,775
 
 ### Top 10 IPs par score
-1. `45.156.87.50` - Score: 3
-2. `46.101.110.21` - Score: 3
-3. `171.231.194.225` - Score: 3
-4. `146.70.218.122` - Score: 3
-5. `185.226.197.57` - Score: 3
-6. `18.116.101.220` - Score: 3
-7. `170.64.130.197` - Score: 3
-8. `179.43.153.18` - Score: 3
-9. `223.134.89.104` - Score: 3
-10. `111.119.44.29` - Score: 3
+1. `58.182.58.128` - Score: 4
+2. `116.99.173.142` - Score: 3
+3. `152.89.22.128` - Score: 3
+4. `152.32.182.8` - Score: 3
+5. `164.92.246.105` - Score: 3
+6. `20.204.115.83` - Score: 3
+7. `23.132.164.245` - Score: 3
+8. `47.250.81.195` - Score: 3
+9. `101.96.192.45` - Score: 3
+10. `146.70.218.122` - Score: 3
 
 
 ---
@@ -33,18 +33,18 @@
 - **Sources consultées** : 6
 - **Sources réussies** : 6
 - **Sources échouées** : 0
-- **IPs brutes collectées** : 151,084
-- **IPs uniques** : 118,561
+- **IPs brutes collectées** : 153,526
+- **IPs uniques** : 120,144
 - **IPs dans la liste finale** : 100,000
 
 ### Top 10 IPs par score
-1. `66.240.223.240` - Score: 3
-2. `46.151.182.234` - Score: 3
-3. `64.89.160.222` - Score: 3
-4. `185.180.141.42` - Score: 3
-5. `109.160.32.136` - Score: 3
-6. `193.32.162.84` - Score: 3
-7. `185.226.93.242` - Score: 3
-8. `102.220.160.47` - Score: 3
-9. `158.51.96.38` - Score: 3
-10. `91.92.40.12` - Score: 3
+1. `91.92.47.41` - Score: 3
+2. `172.236.228.227` - Score: 3
+3. `85.217.140.38` - Score: 3
+4. `46.151.182.234` - Score: 3
+5. `167.94.146.49` - Score: 3
+6. `167.71.52.200` - Score: 3
+7. `169.40.142.144` - Score: 3
+8. `91.92.40.12` - Score: 3
+9. `109.233.21.109` - Score: 3
+10. `109.160.32.136` - Score: 3
