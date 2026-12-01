@@ -1,6 +1,6 @@
 # IP Blocklist Aggregator - Statistics
 
-**Dernière mise à jour** : 2026-12-01 00:00:30
+**Dernière mise à jour** : 2026-12-01 06:00:30
 
 ---
 
@@ -9,21 +9,21 @@
 - **Sources consultées** : 8
 - **Sources réussies** : 7
 - **Sources échouées** : 1
-- **IPs brutes collectées** : 58,232
-- **IPs uniques** : 41,320
-- **IPs dans la liste finale** : 41,320
+- **IPs brutes collectées** : 57,982
+- **IPs uniques** : 43,801
+- **IPs dans la liste finale** : 43,801
 
 ### Top 10 IPs par score
-1. `165.227.47.218` - Score: 3
-2. `36.255.97.54` - Score: 3
-3. `124.156.205.117` - Score: 3
-4. `157.230.95.45` - Score: 3
-5. `77.90.185.239` - Score: 3
-6. `206.81.20.184` - Score: 3
-7. `119.97.184.93` - Score: 3
-8. `165.154.163.132` - Score: 3
-9. `193.95.2.203` - Score: 3
-10. `165.227.160.189` - Score: 3
+1. `93.152.221.19` - Score: 3
+2. `101.33.68.140` - Score: 3
+3. `27.79.0.195` - Score: 3
+4. `102.220.161.85` - Score: 3
+5. `103.143.239.193` - Score: 3
+6. `167.71.229.198` - Score: 3
+7. `103.9.184.22` - Score: 3
+8. `139.59.42.255` - Score: 3
+9. `45.138.12.45` - Score: 3
+10. `147.90.88.74` - Score: 3
 
 
 ---
@@ -33,18 +33,18 @@
 - **Sources consultées** : 6
 - **Sources réussies** : 6
 - **Sources échouées** : 0
-- **IPs brutes collectées** : 153,643
-- **IPs uniques** : 119,950
+- **IPs brutes collectées** : 153,603
+- **IPs uniques** : 120,106
 - **IPs dans la liste finale** : 100,000
 
 ### Top 10 IPs par score
-1. `109.160.32.45` - Score: 3
-2. `109.160.32.136` - Score: 3
-3. `85.217.140.9` - Score: 3
-4. `212.129.34.236` - Score: 3
-5. `118.25.50.203` - Score: 3
-6. `103.82.22.59` - Score: 3
-7. `27.79.5.137` - Score: 3
-8. `85.217.140.51` - Score: 3
-9. `109.160.32.39` - Score: 3
-10. `45.148.10.157` - Score: 3
+1. `102.220.161.244` - Score: 3
+2. `141.98.10.127` - Score: 3
+3. `91.92.47.97` - Score: 3
+4. `181.215.115.186` - Score: 3
+5. `78.128.114.166` - Score: 3
+6. `193.32.162.84` - Score: 3
+7. `185.247.137.143` - Score: 3
+8. `159.65.116.16` - Score: 3
+9. `102.220.160.143` - Score: 3
+10. `77.90.185.122` - Score: 3
